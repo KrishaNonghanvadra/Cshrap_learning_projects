@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Advertisements>
+	<Ad>
+		
+		<ImageUrl>img/IMG_8921.JPG</ImageUrl>
+		<NavigateUrl>www.bird.com</NavigateUrl>
+		<AlternateText>Bird</AlternateText>
+		<Impression>2</Impression>
+		<Keyworks>bird, fly, wing</Keyworks>
+	</Ad>
+	<Ad>
+		<ImageUrl>img/IMG_8910.JPG</ImageUrl>
+		<NavigateUrl>www.cat.com</NavigateUrl>
+		<AlternateText>Cat</AlternateText>
+		<Impression>3</Impression>
+		<Keyworks>meow, cute, black,cat</Keyworks>
+	</Ad>
+</Advertisements>

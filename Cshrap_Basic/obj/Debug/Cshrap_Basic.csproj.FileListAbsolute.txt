@@ -1,0 +1,7 @@
+D:\Csharp_projects\Cshrap_Basic\bin\Debug\Cshrap_Basic.exe.config
+D:\Csharp_projects\Cshrap_Basic\bin\Debug\Cshrap_Basic.exe
+D:\Csharp_projects\Cshrap_Basic\bin\Debug\Cshrap_Basic.pdb
+D:\Csharp_projects\Cshrap_Basic\obj\Debug\Cshrap_Basic.csproj.AssemblyReference.cache
+D:\Csharp_projects\Cshrap_Basic\obj\Debug\Cshrap_Basic.csproj.CoreCompileInputs.cache
+D:\Csharp_projects\Cshrap_Basic\obj\Debug\Cshrap_Basic.exe
+D:\Csharp_projects\Cshrap_Basic\obj\Debug\Cshrap_Basic.pdb
